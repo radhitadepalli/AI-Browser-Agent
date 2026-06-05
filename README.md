@@ -45,7 +45,7 @@ ai-browser-agent/
 ### 1. Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/radhitadepalli/AI-Browser-Agent>
 cd ai-browser-agent
 ```
 
